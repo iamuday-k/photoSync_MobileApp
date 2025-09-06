@@ -1,4 +1,4 @@
-package com.mywifiapp
+package com.anonymous.mywifiapp
 
 import android.app.Application
 import com.facebook.react.PackageList

@@ -1,4 +1,7 @@
 {
   "name": "MyWifiApp",
-  "displayName": "MyWifiApp"
+  "displayName": "MyWifiApp",
+  "android": {
+    "package": "com.anonymous.mywifiapp"
+  }
 }
